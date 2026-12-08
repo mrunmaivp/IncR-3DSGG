@@ -112,7 +112,19 @@
       font-family: 'Fira Code', monospace;
       font-size: 0.85rem;
       color: var(--text-light);
-      margin-top: 0.2rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .uni-logo {
+      margin-top: 0.9rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    .uni-logo img {
+      height: 72px;
+      width: auto;
+      display: block;
     }
 
     /* Action Links/Buttons (Academic Pill Style) */
@@ -449,24 +461,27 @@
       </div>
 
       <div class="affiliations">
+        <div class="emails">{mrunmai.phatak, daniel.kienzle, roman.kueble, joerg.haehner, rainer.lienhart}@uni-a.de</div>
         <div><sup>1</sup>Machine Learning and Computer Vision Lab &nbsp;&nbsp;&bull;&nbsp;&nbsp; <sup>2</sup>Organic Computing Group</div>
         <div>Universität Augsburg, Germany</div>
-        <div class="emails">{mrunmai.phatak, daniel.kienzle, roman.kueble, joerg.haehner, rainer.lienhart}@uni-a.de</div>
+        <div class="uni-logo">
+          <img src="img/unilogo.png" alt="Universität Augsburg Logo">
+        </div>
       </div>
 
       <!-- Links Bar -->
       <div class="links-bar">
-        <a href="#paper" class="academic-btn" onclick="alert('Paper PDF will be available upon camera-ready / arXiv release.'); return false;">
+        <a href="https://arxiv.org/pdf/2611.15429" class="academic-btn" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
-          Paper (Coming Soon)
+          Paper
         </a>
         <a href="#supp" class="academic-btn" onclick="alert('Supplementary material will be released upon publication.'); return false;">
           <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
           Supplementary (Coming Soon)
         </a>
-        <a href="#code" class="academic-btn" onclick="alert('Code and model checkpoints will be released upon acceptance.'); return false;">
+        <a href="https://github.com/mrunmaivp/incr_3dsgg" class="academic-btn" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24"><path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg>
-          Code &amp; Checkpoints (Soon)
+          Code &amp; Checkpoints
         </a>
         <a href="#bibtex" class="academic-btn">
           <svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
